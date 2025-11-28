@@ -1,0 +1,10 @@
+The document presents three final-exam cybersecurity tasks completed by the student.
+
+Task 1 covers building a hybrid encrypted messaging system.
+User A creates an RSA key pair, and User B writes a message, encrypts it with a randomly generated AES-256 key, and then encrypts that AES key using User A’s RSA public key. User A decrypts the AES key with the RSA private key and then decrypts the message. Screenshots and scripts show each step.
+
+Task 2 demonstrates a secure file exchange process between Alice and Bob.
+Alice creates a plaintext file, generates an AES key and IV, encrypts the file, and encrypts the AES key using Bob’s RSA public key. Bob decrypts both the AES key and the file, verifying integrity with SHA-256.
+
+Task 3 analyzes a TLS connection.
+Using openssl s_client, the certificate chain, TLS version, and cipher suite for google.com were recorded. A Wireshark capture shows the TLS handshake, including Client Hello, Server Certificate, and key-exchange messages. The summary explains briefly how TLS ensures confidentiality (via encryption) and integrity (via authenticated encryption).
